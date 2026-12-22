@@ -1089,8 +1089,8 @@ $("#notices").innerHTML = NOTICES.map((n,i)=> !n.body.length ? `
       <span class="date">${n.date}</span>
     </div>
   </div>`).join("");
-/* 카카오톡 비즈니스 채널 주소 (4번째 타일 '카카오톡 문의하기') */
-const KAKAO_CH = "https://pf.kakao.com/_xnhINX";
+/* 카카오톡 오픈채팅방 주소 (4번째 타일 '카카오톡 문의하기') */
+const KAKAO_CH = "https://open.kakao.com/o/gLiAYjZi";
 $("#notices").insertAdjacentHTML("beforeend",`
   <div class="side-col">
   <a class="bcard" href="https://bborami.github.io/BusinessCard/" target="_blank" rel="noopener">
@@ -1103,7 +1103,7 @@ $("#notices").insertAdjacentHTML("beforeend",`
   <a class="bcard kakao" id="bnrKakao" href="${KAKAO_CH}" target="_blank" rel="noopener">
     <span class="bcard-row">
       <svg class="bcard-ic" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.5C6.8 3.5 2.6 6.8 2.6 10.9c0 2.6 1.7 4.9 4.3 6.2l-1.1 4c-.1.3.3.6.6.4l4.7-3.1c.3 0 .6.1.9.1 5.2 0 9.4-3.3 9.4-7.4S17.2 3.5 12 3.5z"/></svg>
-      <span><strong class="bnr-t">카카오톡 문의하기</strong><span class="bnr-d">카카오톡 채널 바로가기</span></span>
+      <span><strong class="bnr-t">카카오톡 문의하기</strong><span class="bnr-d">오픈채팅방 바로가기</span></span>
     </span>
   </a>
   </div>`);
